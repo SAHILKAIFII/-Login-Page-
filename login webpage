@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Styled Login Page</title>
+ <style>
+ body {
+ background-color: lightblue;
+ font-family: Arial;
+ }
+ .login-box {
+ width: 300px;
+ margin: 100px auto;
+ padding: 25px;
+ background-color: white;
+ border-radius: 10px;
+ text-align: center;
+ }
+ h2 { color: blue; }
+ input {
+ width: 90%;
+ padding: 10px;
+ margin: 10px;
+ border: 1px solid gray;
+ border-radius: 5px;
+ }
+ button {
+ width: 95%;
+ padding: 10px;
+ background-color: blue;
+ color: white;
+ border: none;
+ border-radius: 5px;
+ }
+ button:hover {
+ background-color: darkblue;
+ }
+ </style>
+</head>
+<body>
+ <div class="login-box">
+ <h2>User Login</h2>
+ <form>
+ <input type="text"
+ placeholder="Enter Username" required>
+ <input type="password"
+ placeholder="Enter Password" required>
+ <button type="submit">Login</button>
+ <input type="reset" value="Reset">
+ </form>
+</div>
+</body>
+</html>
